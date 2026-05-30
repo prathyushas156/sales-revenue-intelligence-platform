@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data (optional — uncomment to exclude large CSVs from git)
+# data/raw/*.csv
+
+# Analytics outputs
+outputs/analytics/*.png
+outputs/analytics/*.json
+outputs/analytics/*.csv
+
+# Environment secrets
+.env
+*.credentials

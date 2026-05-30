@@ -1,0 +1,62 @@
+// ============================================================================
+// Row-Level Security (RLS) - Power BI
+// Define in Modeling > Manage Roles
+// ============================================================================
+
+// ROLE: Regional Manager
+// Users see only their assigned region's data
+
+[Region Filter - Regional Manager] =
+dim_sales_reps[Region] = USERPRINCIPALNAME()
+// In production, map users via a bridge table:
+// UserRegion[Email] = USERPRINCIPALNAME() AND UserRegion[Region] = dim_sales_reps[Region]
+
+// --- Alternative: Bridge Table Pattern ---
+// Table: UserRegionMapping (Email, Region)
+// RLS Filter on fact_sales (via dim_sales_reps relationship):
+//
+// dim_sales_reps[Region] IN
+//     CALCULATETABLE(
+//         VALUES(UserRegionMapping[Region]),
+//         UserRegionMapping[Email] = USER_QUERY()
+//     )
+
+// ROLE: Sales Rep (Individual)
+// Reps see only their own transactions
+
+[Rep Filter - Sales Rep] =
+dim_sales_reps[RepName] = LOOKUPVALUE(
+    UserRepMapping[RepName],
+    UserRepMapping[Email], USERPRINCIPALNAME()
+)
+
+// ROLE: Executive (Unrestricted)
+// No filters applied - full dataset access
+
+// ROLE: Finance Analyst
+// Read-only access to all regions, no PII masking needed for this dataset
+
+// ============================================================================
+// DAX for Dynamic RLS Testing
+// ============================================================================
+
+Current User Region = 
+LOOKUPVALUE(
+    UserRegionMapping[Region],
+    UserRegionMapping[Email], USERPRINCIPALNAME(),
+    "Unassigned"
+)
+
+RLS Test - Visible Revenue = 
+[Total Revenue]
+
+// ============================================================================
+// Sample UserRegionMapping Table (create in Power BI or import from CSV)
+// ============================================================================
+// Email                    | Region
+// -------------------------|--------
+// north.manager@corp.com   | North
+// south.manager@corp.com   | South
+// east.manager@corp.com    | East
+// west.manager@corp.com    | West
+// ceo@corp.com             | (Executive - no RLS)

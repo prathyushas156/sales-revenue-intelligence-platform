@@ -1,0 +1,316 @@
+// ============================================================================
+// Sales Revenue Intelligence Platform - DAX Measures
+// Import into Power BI: Modeling > New Measure
+// Requires star schema: fact_sales + dim tables + dim_date
+// ============================================================================
+
+// --- BASE MEASURES ---
+
+Total Revenue = 
+SUMX(
+    fact_sales,
+    RELATED(dim_products[UnitPrice]) * fact_sales[Quantity] 
+        * (1 - fact_sales[Discount_Percent] / 100)
+)
+
+Total Cost = 
+SUMX(
+    fact_sales,
+    RELATED(dim_products[UnitCost]) * fact_sales[Quantity]
+)
+
+Total Shipping Cost = 
+SUM(fact_sales[Shipping_Cost])
+
+Gross Revenue = 
+SUMX(
+    fact_sales,
+    RELATED(dim_products[UnitPrice]) * fact_sales[Quantity]
+)
+
+Gross Profit = 
+[Total Revenue] - [Total Cost] - [Total Shipping Cost]
+
+Net Profit Margin % = 
+DIVIDE([Gross Profit], [Total Revenue], 0)
+
+Total Orders = 
+DISTINCTCOUNT(fact_sales[SalesID])
+
+Average Order Value = 
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Total Quantity = 
+SUM(fact_sales[Quantity])
+
+Total Discount Amount = 
+[Gross Revenue] - [Total Revenue]
+
+Avg Discount % = 
+AVERAGE(fact_sales[Discount_Percent])
+
+
+// --- TARGET & PERFORMANCE ---
+
+Monthly Target = 
+SUM(dim_sales_reps[Monthly_Target_Sales])
+
+Sales vs Target % = 
+DIVIDE([Total Revenue], [Monthly Target], 0)
+
+Target Gap = 
+[Total Revenue] - [Monthly Target]
+
+Target Status = 
+IF(
+    [Sales vs Target %] >= 1, "Target Met",
+    IF([Sales vs Target %] >= 0.9, "Near Target", "Below Target")
+)
+
+
+// --- TIME INTELLIGENCE ---
+
+Revenue PY = 
+CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR(dim_date[FullDate])
+)
+
+Revenue PM = 
+CALCULATE(
+    [Total Revenue],
+    DATEADD(dim_date[FullDate], -1, MONTH)
+)
+
+YoY Growth % = 
+VAR CurrentRevenue = [Total Revenue]
+VAR PriorRevenue = [Revenue PY]
+RETURN
+DIVIDE(CurrentRevenue - PriorRevenue, PriorRevenue, BLANK())
+
+MoM Growth % = 
+VAR CurrentRevenue = [Total Revenue]
+VAR PriorRevenue = [Revenue PM]
+RETURN
+DIVIDE(CurrentRevenue - PriorRevenue, PriorRevenue, BLANK())
+
+YoY Growth Indicator = 
+IF([YoY Growth %] > 0, "▲ Growth", IF([YoY Growth %] < 0, "▼ Decline", "— Flat"))
+
+Rolling 3-Month Revenue = 
+CALCULATE(
+    [Total Revenue],
+    DATESINPERIOD(
+        dim_date[FullDate],
+        MAX(dim_date[FullDate]),
+        -3,
+        MONTH
+    )
+)
+
+Rolling 3-Month Avg Revenue = 
+DIVIDE([Rolling 3-Month Revenue], 3, 0)
+
+YTD Revenue = 
+TOTALYTD([Total Revenue], dim_date[FullDate])
+
+QTD Revenue = 
+TOTALQTD([Total Revenue], dim_date[FullDate])
+
+MTD Revenue = 
+TOTALMTD([Total Revenue], dim_date[FullDate])
+
+
+// --- RANKING & PARETO ---
+
+Revenue Rank = 
+RANKX(
+    ALLSELECTED(dim_sales_reps[RepName]),
+    [Total Revenue],
+    ,
+    DESC,
+    Dense
+)
+
+Region Revenue Rank = 
+RANKX(
+    ALLSELECTED(dim_sales_reps[Region]),
+    [Total Revenue],
+    ,
+    DESC,
+    Dense
+)
+
+Product Revenue Rank = 
+RANKX(
+    ALLSELECTED(dim_products[ProductName]),
+    [Total Revenue],
+    ,
+    DESC,
+    Dense
+)
+
+Revenue Contribution % = 
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALLSELECTED()),
+    0
+)
+
+Profit Contribution % = 
+DIVIDE(
+    [Gross Profit],
+    CALCULATE([Gross Profit], ALLSELECTED()),
+    0
+)
+
+// Pareto: cumulative profit % for 80/20 analysis
+Cumulative Profit % = 
+VAR CurrentProfit = [Gross Profit]
+VAR AllProducts = 
+    ADDCOLUMNS(
+        ALLSELECTED(dim_products[ProductName]),
+        "@Profit", CALCULATE([Gross Profit])
+    )
+VAR SortedTable = 
+    TOPN(
+        COUNTROWS(AllProducts),
+        AllProducts,
+        [@Profit], DESC
+    )
+VAR RunningTotal = 
+    SUMX(
+        FILTER(
+            SortedTable,
+            [@Profit] >= CurrentProfit
+        ),
+        [@Profit]
+    )
+VAR TotalProfit = 
+    CALCULATE([Gross Profit], ALLSELECTED(dim_products))
+RETURN
+DIVIDE(RunningTotal, TotalProfit, 0)
+
+Is Pareto Top 80% = 
+[Cumulative Profit %] <= 0.80
+
+
+// --- CUSTOMER ANALYTICS ---
+
+Unique Customers = 
+DISTINCTCOUNT(fact_sales[CustomerID])
+
+Revenue per Customer = 
+DIVIDE([Total Revenue], [Unique Customers], 0)
+
+// Customer Retention: % of prior-period customers who purchased again
+Retained Customers = 
+VAR PriorPeriodCustomers = 
+    CALCULATETABLE(
+        VALUES(fact_sales[CustomerID]),
+        DATEADD(dim_date[FullDate], -1, QUARTER)
+    )
+VAR CurrentCustomers = 
+    VALUES(fact_sales[CustomerID])
+RETURN
+COUNTROWS(
+    INTERSECT(PriorPeriodCustomers, CurrentCustomers)
+)
+
+Prior Period Customers = 
+CALCULATE(
+    [Unique Customers],
+    DATEADD(dim_date[FullDate], -1, QUARTER)
+)
+
+Customer Retention Rate = 
+DIVIDE([Retained Customers], [Prior Period Customers], BLANK())
+
+New Customers = 
+[Unique Customers] - [Retained Customers]
+
+
+// --- REGIONAL & SEGMENT ---
+
+Revenue by Region = 
+CALCULATE([Total Revenue], ALLEXCEPT(dim_sales_reps, dim_sales_reps[Region]))
+
+Region vs Company Avg = 
+VAR RegionRev = [Total Revenue]
+VAR CompanyAvg = 
+    AVERAGEX(
+        VALUES(dim_sales_reps[Region]),
+        CALCULATE([Total Revenue])
+    )
+RETURN
+DIVIDE(RegionRev - CompanyAvg, CompanyAvg, BLANK())
+
+Underperforming Region Flag = 
+IF([Region vs Company Avg] < -0.15, "HIGH RISK", 
+    IF([Region vs Company Avg] < 0, "UNDERPERFORMING", "ON TRACK"))
+
+
+// --- DISCOUNT ANALYSIS ---
+
+Discount Impact on Margin = 
+VAR WithDiscount = [Net Profit Margin %]
+VAR NoDiscountMargin = 
+    DIVIDE(
+        SUMX(
+            fact_sales,
+            (RELATED(dim_products[UnitPrice]) - RELATED(dim_products[UnitCost])) 
+                * fact_sales[Quantity]
+        ) - [Total Shipping Cost],
+        [Gross Revenue],
+        0
+    )
+RETURN
+WithDiscount - NoDiscountMargin
+
+High Discount Orders = 
+CALCULATE(
+    [Total Orders],
+    fact_sales[Discount_Percent] > 20
+)
+
+High Discount Order % = 
+DIVIDE([High Discount Orders], [Total Orders], 0)
+
+
+// --- DYNAMIC TITLES ---
+
+Dynamic Report Title = 
+"Sales Performance | " & 
+SELECTEDVALUE(dim_sales_reps[Region], "All Regions") & " | " &
+FORMAT(MAX(dim_date[FullDate]), "MMM YYYY")
+
+Selected Period Label = 
+IF(
+    HASONEVALUE(dim_date[MonthName]),
+    SELECTEDVALUE(dim_date[MonthName]) & " " & SELECTEDVALUE(dim_date[Year]),
+    "Multiple Periods"
+)
+
+
+// --- FORECASTING SUPPORT ---
+
+Revenue Trend = 
+VAR Last3Months = 
+    CALCULATE(
+        [Total Revenue],
+        DATESINPERIOD(dim_date[FullDate], MAX(dim_date[FullDate]), -3, MONTH)
+    )
+VAR Prior3Months = 
+    CALCULATE(
+        [Total Revenue],
+        DATEADD(
+            DATESINPERIOD(dim_date[FullDate], MAX(dim_date[FullDate]), -3, MONTH),
+            -3,
+            MONTH
+        )
+    )
+RETURN
+DIVIDE(Last3Months - Prior3Months, Prior3Months, BLANK())
+
+Forecast Revenue (Simple) = 
+[Total Revenue] * (1 + [MoM Growth %])

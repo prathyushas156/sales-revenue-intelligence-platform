@@ -1,0 +1,351 @@
+ProductID,ProductName,Category,SubCategory,UnitCost,UnitPrice,Supplier,LaunchDate
+P00001,Accessories Max 2094,Electronics,Accessories,565.23,1125.24,GlobalTech Supplies,2025-11-27
+P00002,Swimming Pro 8412,Sports,Swimming,365.64,690.99,Apex Distribution,2023-10-22
+P00003,Outdoor Sports Max 5499,Sports,Outdoor Sports,486.31,835.91,Apex Distribution,2024-05-08
+P00004,Kitchen Max 2839,Home & Garden,Kitchen,846.25,1062.61,BlueRiver Logistics,2022-02-10
+P00005,Accessories Lite 6810,Electronics,Accessories,423.32,918.58,Vertex Commerce,2024-02-20
+P00006,Skincare Pro 7458,Beauty,Skincare,79.31,98.67,BlueRiver Logistics,2023-08-23
+P00007,Frozen Standard 855,Grocery,Frozen,60.96,87.16,Apex Distribution,2021-11-17
+P00008,Skincare Elite 5687,Beauty,Skincare,22.33,34.68,BlueRiver Logistics,2024-09-15
+P00009,Pantry Elite 7700,Grocery,Pantry,42.31,75.43,Vertex Commerce,2025-11-07
+P00010,Appliances Max 6403,Home & Garden,Appliances,533.88,748.45,PrimeSource Inc,2025-02-24
+P00011,Skincare Plus 4768,Beauty,Skincare,6.02,11.39,BlueRiver Logistics,2022-06-30
+P00012,Sportswear Pro 2530,Apparel,Sportswear,88.86,145.78,GlobalTech Supplies,2026-02-23
+P00013,Outdoor Max 5787,Home & Garden,Outdoor,553.23,905.65,BlueRiver Logistics,2025-12-09
+P00014,Team Sports Pro 3539,Sports,Team Sports,363.89,514.3,Apex Distribution,2023-05-14
+P00015,Snacks Elite 8233,Grocery,Snacks,19.43,38.53,GlobalTech Supplies,2026-02-27
+P00016,Snacks Plus 5099,Grocery,Snacks,16.41,28.53,Vertex Commerce,2025-09-16
+P00017,Frozen Elite 3409,Grocery,Frozen,19.9,38.35,GlobalTech Supplies,2024-10-01
+P00018,Laptops Pro 9015,Electronics,Laptops,1181.22,1819.77,Summit Wholesale,2022-10-21
+P00019,Beverages Standard 2463,Grocery,Beverages,41.63,63.57,NovaTrade Partners,2025-07-06
+P00020,Fragrance Pro 3455,Beauty,Fragrance,62.01,78.73,Horizon Retail Co,2024-08-24
+P00021,Appliances Lite 2708,Home & Garden,Appliances,963.69,1335.44,Vertex Commerce,2022-07-29
+P00022,Sportswear Pro 4525,Apparel,Sportswear,102.9,143.06,Horizon Retail Co,2025-12-09
+P00023,Tablets Plus 5513,Electronics,Tablets,385.76,545.78,PrimeSource Inc,2022-05-10
+P00024,Appliances Standard 3155,Home & Garden,Appliances,800.8,1446.01,BlueRiver Logistics,2023-01-26
+P00025,Tablets Standard 7889,Electronics,Tablets,1295.22,1642.11,GlobalTech Supplies,2022-08-10
+P00026,Footwear Pro 1834,Apparel,Footwear,83.55,109.0,Summit Wholesale,2022-12-31
+P00027,Skincare Standard 6162,Beauty,Skincare,112.39,185.76,Summit Wholesale,2024-02-18
+P00028,Men's Wear Max 743,Apparel,Men's Wear,184.88,288.18,GlobalTech Supplies,2024-01-13
+P00029,Footwear Plus 5467,Apparel,Footwear,73.24,154.84,Apex Distribution,2025-07-15
+P00030,Makeup Standard 2916,Beauty,Makeup,45.79,72.99,GlobalTech Supplies,2022-02-25
+P00031,Appliances Plus 3225,Home & Garden,Appliances,1309.45,1704.77,GlobalTech Supplies,2024-11-04
+P00032,Cycling Max 9392,Sports,Cycling,156.14,271.07,Vertex Commerce,2022-09-28
+P00033,Men's Wear Pro 1498,Apparel,Men's Wear,202.85,276.05,Summit Wholesale,2025-03-02
+P00034,Outdoor Sports Elite 2106,Sports,Outdoor Sports,391.26,751.06,Horizon Retail Co,2021-08-06
+P00035,Outdoor Sports Lite 1888,Sports,Outdoor Sports,344.99,475.66,PrimeSource Inc,2021-06-16
+P00036,Fitness Lite 1000,Sports,Fitness,183.71,405.7,BlueRiver Logistics,2025-08-01
+P00037,Organic Elite 318,Grocery,Organic,50.69,80.72,Vertex Commerce,2024-01-09
+P00038,Outdoor Max 3861,Home & Garden,Outdoor,567.17,722.47,NovaTrade Partners,2022-09-16
+P00039,Audio Max 8929,Electronics,Audio,496.02,640.37,PrimeSource Inc,2025-12-30
+P00040,Skincare Elite 2876,Beauty,Skincare,61.49,123.87,NovaTrade Partners,2026-02-09
+P00041,Frozen Pro 9349,Grocery,Frozen,55.56,87.54,GlobalTech Supplies,2024-03-13
+P00042,Women's Wear Pro 3035,Apparel,Women's Wear,29.92,52.56,Summit Wholesale,2021-07-26
+P00043,Frozen Max 348,Grocery,Frozen,39.95,53.55,BlueRiver Logistics,2022-01-30
+P00044,Accessories Lite 900,Electronics,Accessories,287.29,371.08,Apex Distribution,2023-07-17
+P00045,Snacks Lite 5257,Grocery,Snacks,26.15,45.5,NovaTrade Partners,2024-10-14
+P00046,Organic Plus 8423,Grocery,Organic,3.17,5.15,GlobalTech Supplies,2025-08-07
+P00047,Skincare Plus 1896,Beauty,Skincare,41.45,89.62,Horizon Retail Co,2025-07-07
+P00048,Personal Care Pro 6668,Beauty,Personal Care,52.32,98.79,GlobalTech Supplies,2022-03-02
+P00049,Kids Plus 7674,Apparel,Kids,177.67,242.08,Summit Wholesale,2024-09-08
+P00050,Organic Standard 9271,Grocery,Organic,37.01,55.46,Apex Distribution,2025-09-29
+P00051,Accessories Elite 2759,Electronics,Accessories,1418.45,2175.34,PrimeSource Inc,2023-09-20
+P00052,Frozen Pro 4806,Grocery,Frozen,57.82,74.03,Summit Wholesale,2021-12-30
+P00053,Furniture Pro 9160,Home & Garden,Furniture,1107.38,1570.36,Horizon Retail Co,2021-10-16
+P00054,Fitness Pro 5448,Sports,Fitness,209.2,274.12,GlobalTech Supplies,2024-02-03
+P00055,Skincare Plus 5207,Beauty,Skincare,34.55,43.17,BlueRiver Logistics,2024-03-21
+P00056,Makeup Lite 7946,Beauty,Makeup,44.59,70.41,Vertex Commerce,2022-09-17
+P00057,Fitness Elite 6460,Sports,Fitness,134.62,183.8,Summit Wholesale,2025-03-17
+P00058,Pantry Plus 8945,Grocery,Pantry,4.96,7.28,GlobalTech Supplies,2021-10-12
+P00059,Audio Pro 8386,Electronics,Audio,84.72,177.3,Vertex Commerce,2022-12-10
+P00060,Personal Care Max 6314,Beauty,Personal Care,102.61,196.11,BlueRiver Logistics,2023-06-26
+P00061,Cycling Plus 9672,Sports,Cycling,88.72,142.72,Vertex Commerce,2024-09-28
+P00062,Pantry Elite 705,Grocery,Pantry,21.29,36.49,PrimeSource Inc,2025-02-06
+P00063,Decor Standard 5099,Home & Garden,Decor,589.9,803.74,NovaTrade Partners,2024-08-31
+P00064,Makeup Elite 7947,Beauty,Makeup,46.49,82.09,Horizon Retail Co,2025-03-04
+P00065,Personal Care Plus 9607,Beauty,Personal Care,70.8,101.36,Vertex Commerce,2024-01-25
+P00066,Outdoor Plus 817,Home & Garden,Outdoor,954.43,1532.25,NovaTrade Partners,2022-07-25
+P00067,Sportswear Lite 9196,Apparel,Sportswear,40.91,72.68,PrimeSource Inc,2023-11-09
+P00068,Frozen Pro 5279,Grocery,Frozen,6.21,11.26,Horizon Retail Co,2023-06-23
+P00069,Skincare Plus 4506,Beauty,Skincare,100.64,192.18,Vertex Commerce,2024-04-30
+P00070,Frozen Plus 596,Grocery,Frozen,61.94,85.29,GlobalTech Supplies,2022-10-13
+P00071,Cycling Plus 4811,Sports,Cycling,106.84,174.87,Apex Distribution,2026-04-16
+P00072,Haircare Standard 2433,Beauty,Haircare,81.34,155.14,Summit Wholesale,2023-10-14
+P00073,Audio Pro 4932,Electronics,Audio,266.66,343.34,BlueRiver Logistics,2022-10-14
+P00074,Haircare Standard 7407,Beauty,Haircare,89.81,157.11,Horizon Retail Co,2022-09-27
+P00075,Fragrance Elite 3198,Beauty,Fragrance,42.07,61.39,PrimeSource Inc,2023-09-18
+P00076,Beverages Standard 1366,Grocery,Beverages,55.55,84.43,BlueRiver Logistics,2022-09-15
+P00077,Footwear Standard 1485,Apparel,Footwear,149.71,281.79,Apex Distribution,2023-04-27
+P00078,Swimming Pro 2782,Sports,Swimming,305.66,653.03,Vertex Commerce,2024-03-31
+P00079,Frozen Max 5490,Grocery,Frozen,8.19,13.6,GlobalTech Supplies,2026-03-03
+P00080,Tablets Standard 3222,Electronics,Tablets,1472.76,2072.22,Apex Distribution,2021-07-27
+P00081,Smartphones Pro 3969,Electronics,Smartphones,1221.21,2300.17,Horizon Retail Co,2023-08-26
+P00082,Audio Pro 6690,Electronics,Audio,380.5,745.57,Horizon Retail Co,2026-02-12
+P00083,Accessories Lite 8647,Electronics,Accessories,1292.12,1642.8,GlobalTech Supplies,2022-12-26
+P00084,Women's Wear Elite 244,Apparel,Women's Wear,29.69,55.75,Horizon Retail Co,2022-05-11
+P00085,Sportswear Pro 8216,Apparel,Sportswear,20.7,25.3,Summit Wholesale,2025-07-24
+P00086,Organic Pro 6723,Grocery,Organic,12.01,23.74,Vertex Commerce,2025-02-15
+P00087,Organic Lite 4520,Grocery,Organic,39.41,70.16,GlobalTech Supplies,2022-04-20
+P00088,Kitchen Max 5527,Home & Garden,Kitchen,161.4,254.85,BlueRiver Logistics,2023-09-04
+P00089,Audio Elite 255,Electronics,Audio,235.86,430.26,NovaTrade Partners,2026-01-25
+P00090,Accessories Pro 794,Electronics,Accessories,1455.52,2451.49,Summit Wholesale,2023-10-29
+P00091,Laptops Elite 3774,Electronics,Laptops,1235.41,2216.15,GlobalTech Supplies,2024-04-22
+P00092,Skincare Max 2619,Beauty,Skincare,127.6,196.2,BlueRiver Logistics,2023-08-30
+P00093,Pantry Elite 4241,Grocery,Pantry,7.34,15.62,Summit Wholesale,2023-09-02
+P00094,Cycling Pro 4669,Sports,Cycling,279.92,593.07,Summit Wholesale,2025-07-21
+P00095,Haircare Pro 9482,Beauty,Haircare,77.65,100.08,NovaTrade Partners,2021-07-18
+P00096,Smartphones Plus 9716,Electronics,Smartphones,652.35,1098.35,Apex Distribution,2024-05-11
+P00097,Tablets Elite 9211,Electronics,Tablets,351.26,583.18,GlobalTech Supplies,2023-05-17
+P00098,Footwear Plus 3573,Apparel,Footwear,110.57,150.12,Summit Wholesale,2025-11-11
+P00099,Cycling Elite 2537,Sports,Cycling,342.5,591.94,Vertex Commerce,2023-04-20
+P00100,Decor Standard 9620,Home & Garden,Decor,488.98,831.06,Summit Wholesale,2023-09-29
+P00101,Fragrance Plus 7359,Beauty,Fragrance,85.5,178.41,Summit Wholesale,2022-02-24
+P00102,Sportswear Standard 512,Apparel,Sportswear,53.37,104.61,GlobalTech Supplies,2024-06-10
+P00103,Laptops Elite 5695,Electronics,Laptops,1689.11,2112.87,NovaTrade Partners,2025-12-12
+P00104,Furniture Pro 4422,Home & Garden,Furniture,332.63,610.11,Vertex Commerce,2021-11-22
+P00105,Personal Care Plus 6717,Beauty,Personal Care,61.6,80.72,GlobalTech Supplies,2025-02-25
+P00106,Outdoor Sports Max 4301,Sports,Outdoor Sports,390.08,863.62,NovaTrade Partners,2024-02-14
+P00107,Fragrance Plus 3402,Beauty,Fragrance,97.43,144.02,GlobalTech Supplies,2021-10-12
+P00108,Makeup Pro 4235,Beauty,Makeup,83.35,109.76,Vertex Commerce,2022-10-31
+P00109,Organic Lite 6543,Grocery,Organic,26.17,51.36,PrimeSource Inc,2022-05-23
+P00110,Team Sports Max 508,Sports,Team Sports,291.25,368.49,Apex Distribution,2022-03-23
+P00111,Decor Lite 9412,Home & Garden,Decor,228.37,303.26,GlobalTech Supplies,2025-02-16
+P00112,Outdoor Sports Plus 7259,Sports,Outdoor Sports,179.16,280.54,Apex Distribution,2021-06-08
+P00113,Laptops Plus 5605,Electronics,Laptops,328.58,646.98,BlueRiver Logistics,2022-02-17
+P00114,Outdoor Standard 7461,Home & Garden,Outdoor,1161.22,1454.25,Summit Wholesale,2022-10-07
+P00115,Snacks Max 6921,Grocery,Snacks,49.05,76.46,Vertex Commerce,2023-09-20
+P00116,Decor Lite 3903,Home & Garden,Decor,1042.75,1729.95,NovaTrade Partners,2025-09-27
+P00117,Team Sports Standard 9981,Sports,Team Sports,382.74,489.97,Horizon Retail Co,2026-03-22
+P00118,Cycling Elite 2665,Sports,Cycling,125.25,180.31,GlobalTech Supplies,2024-10-09
+P00119,Swimming Plus 5708,Sports,Swimming,294.61,417.17,GlobalTech Supplies,2025-08-18
+P00120,Kitchen Lite 8046,Home & Garden,Kitchen,785.57,1341.69,Summit Wholesale,2022-10-28
+P00121,Pantry Max 2918,Grocery,Pantry,33.63,69.23,Horizon Retail Co,2023-10-19
+P00122,Cycling Max 8110,Sports,Cycling,609.35,783.44,Apex Distribution,2023-11-02
+P00123,Team Sports Lite 1624,Sports,Team Sports,275.47,597.33,NovaTrade Partners,2025-10-20
+P00124,Fragrance Pro 3047,Beauty,Fragrance,105.49,152.49,GlobalTech Supplies,2026-04-22
+P00125,Cycling Standard 3319,Sports,Cycling,206.49,453.48,Horizon Retail Co,2022-02-07
+P00126,Footwear Plus 5449,Apparel,Footwear,190.21,241.19,Vertex Commerce,2025-03-28
+P00127,Kids Standard 9535,Apparel,Kids,201.12,249.43,GlobalTech Supplies,2026-01-22
+P00128,Furniture Max 180,Home & Garden,Furniture,717.12,1289.56,Vertex Commerce,2023-02-06
+P00129,Fragrance Elite 1108,Beauty,Fragrance,130.03,162.16,Summit Wholesale,2021-11-13
+P00130,Kids Max 5352,Apparel,Kids,10.24,16.27,GlobalTech Supplies,2025-01-13
+P00131,Haircare Elite 4208,Beauty,Haircare,102.96,180.16,Vertex Commerce,2025-01-28
+P00132,Outdoor Sports Plus 4544,Sports,Outdoor Sports,547.42,771.67,Apex Distribution,2022-11-04
+P00133,Smartphones Pro 6781,Electronics,Smartphones,1667.86,2222.06,NovaTrade Partners,2022-12-28
+P00134,Outdoor Elite 7774,Home & Garden,Outdoor,692.8,1537.96,Apex Distribution,2023-03-12
+P00135,Fitness Max 7372,Sports,Fitness,238.07,528.0,Summit Wholesale,2022-02-15
+P00136,Smartphones Pro 1119,Electronics,Smartphones,1458.33,2292.47,NovaTrade Partners,2024-08-21
+P00137,Laptops Standard 9634,Electronics,Laptops,443.21,544.84,BlueRiver Logistics,2024-11-05
+P00138,Snacks Max 5080,Grocery,Snacks,18.4,39.56,Summit Wholesale,2021-08-07
+P00139,Snacks Elite 8918,Grocery,Snacks,59.4,81.03,Horizon Retail Co,2023-07-29
+P00140,Footwear Plus 347,Apparel,Footwear,136.25,226.55,NovaTrade Partners,2023-04-14
+P00141,Snacks Lite 115,Grocery,Snacks,23.68,31.05,NovaTrade Partners,2024-08-16
+P00142,Tablets Standard 8622,Electronics,Tablets,1054.85,1990.33,Apex Distribution,2023-03-18
+P00143,Organic Lite 2743,Grocery,Organic,31.99,61.68,Vertex Commerce,2023-01-11
+P00144,Furniture Plus 3257,Home & Garden,Furniture,842.43,1076.87,Horizon Retail Co,2024-03-25
+P00145,Haircare Lite 7417,Beauty,Haircare,74.42,92.25,GlobalTech Supplies,2021-09-20
+P00146,Men's Wear Standard 2711,Apparel,Men's Wear,67.73,85.12,Summit Wholesale,2021-06-28
+P00147,Makeup Standard 7796,Beauty,Makeup,15.32,19.67,GlobalTech Supplies,2023-03-17
+P00148,Frozen Standard 2382,Grocery,Frozen,14.87,21.0,Apex Distribution,2023-12-02
+P00149,Laptops Pro 1199,Electronics,Laptops,162.53,324.56,Summit Wholesale,2025-07-13
+P00150,Footwear Max 4725,Apparel,Footwear,72.59,109.92,Vertex Commerce,2023-08-15
+P00151,Outdoor Sports Standard 8645,Sports,Outdoor Sports,224.32,307.17,BlueRiver Logistics,2021-11-02
+P00152,Kitchen Pro 4997,Home & Garden,Kitchen,305.33,641.77,Apex Distribution,2023-12-16
+P00153,Frozen Pro 303,Grocery,Frozen,12.9,16.08,Horizon Retail Co,2024-10-05
+P00154,Laptops Pro 7091,Electronics,Laptops,413.41,511.38,Summit Wholesale,2025-07-29
+P00155,Kitchen Lite 4989,Home & Garden,Kitchen,655.84,1090.11,GlobalTech Supplies,2022-12-13
+P00156,Kids Max 9951,Apparel,Kids,145.45,191.44,Vertex Commerce,2021-12-03
+P00157,Women's Wear Plus 9102,Apparel,Women's Wear,180.46,276.85,Horizon Retail Co,2021-07-27
+P00158,Smartphones Max 1218,Electronics,Smartphones,1434.04,2042.23,Summit Wholesale,2023-08-21
+P00159,Women's Wear Pro 8631,Apparel,Women's Wear,93.42,132.99,GlobalTech Supplies,2022-04-14
+P00160,Makeup Max 8467,Beauty,Makeup,10.33,13.61,BlueRiver Logistics,2023-02-02
+P00161,Sportswear Plus 2438,Apparel,Sportswear,51.71,105.38,PrimeSource Inc,2025-08-08
+P00162,Skincare Plus 1301,Beauty,Skincare,107.11,141.68,Horizon Retail Co,2022-06-05
+P00163,Men's Wear Plus 3942,Apparel,Men's Wear,8.92,19.72,PrimeSource Inc,2023-06-28
+P00164,Swimming Plus 1905,Sports,Swimming,494.38,795.32,NovaTrade Partners,2025-07-08
+P00165,Skincare Plus 9768,Beauty,Skincare,87.42,122.96,Vertex Commerce,2024-08-22
+P00166,Men's Wear Lite 8405,Apparel,Men's Wear,135.7,184.77,NovaTrade Partners,2022-03-01
+P00167,Cycling Max 5372,Sports,Cycling,343.0,509.34,BlueRiver Logistics,2022-08-20
+P00168,Haircare Standard 9248,Beauty,Haircare,70.29,154.09,Summit Wholesale,2025-08-05
+P00169,Beverages Standard 9399,Grocery,Beverages,45.33,72.24,GlobalTech Supplies,2024-03-23
+P00170,Personal Care Pro 3660,Beauty,Personal Care,48.26,85.04,Horizon Retail Co,2024-01-10
+P00171,Men's Wear Lite 2513,Apparel,Men's Wear,36.09,71.86,PrimeSource Inc,2021-06-30
+P00172,Decor Standard 4188,Home & Garden,Decor,692.49,1398.96,Summit Wholesale,2023-02-26
+P00173,Accessories Plus 4498,Electronics,Accessories,976.43,1841.27,GlobalTech Supplies,2021-08-30
+P00174,Personal Care Pro 132,Beauty,Personal Care,91.53,174.45,PrimeSource Inc,2023-11-10
+P00175,Outdoor Standard 8068,Home & Garden,Outdoor,29.06,63.49,BlueRiver Logistics,2021-06-22
+P00176,Organic Plus 5756,Grocery,Organic,26.2,37.32,Summit Wholesale,2024-08-14
+P00177,Decor Standard 769,Home & Garden,Decor,545.63,1151.33,PrimeSource Inc,2023-11-07
+P00178,Kitchen Pro 3146,Home & Garden,Kitchen,587.03,760.91,BlueRiver Logistics,2024-09-11
+P00179,Smartphones Pro 4781,Electronics,Smartphones,1744.02,2389.49,Vertex Commerce,2025-05-10
+P00180,Swimming Elite 4840,Sports,Swimming,199.97,268.34,Summit Wholesale,2021-07-14
+P00181,Tablets Standard 989,Electronics,Tablets,550.75,685.62,Horizon Retail Co,2026-04-15
+P00182,Sportswear Elite 1440,Apparel,Sportswear,121.69,156.21,NovaTrade Partners,2025-03-06
+P00183,Sportswear Lite 6177,Apparel,Sportswear,128.82,264.85,Horizon Retail Co,2025-10-24
+P00184,Appliances Elite 2301,Home & Garden,Appliances,119.21,155.02,Summit Wholesale,2021-09-14
+P00185,Furniture Plus 5257,Home & Garden,Furniture,952.85,1610.09,PrimeSource Inc,2024-05-08
+P00186,Smartphones Plus 5287,Electronics,Smartphones,223.49,442.75,BlueRiver Logistics,2024-06-26
+P00187,Makeup Max 398,Beauty,Makeup,53.97,80.53,Vertex Commerce,2025-10-13
+P00188,Smartphones Lite 7293,Electronics,Smartphones,1827.33,2356.76,GlobalTech Supplies,2025-03-08
+P00189,Kitchen Standard 708,Home & Garden,Kitchen,1214.31,1611.37,Apex Distribution,2023-02-18
+P00190,Women's Wear Lite 7495,Apparel,Women's Wear,109.79,217.41,NovaTrade Partners,2023-07-05
+P00191,Team Sports Pro 461,Sports,Team Sports,176.78,242.35,Horizon Retail Co,2024-11-15
+P00192,Audio Standard 4570,Electronics,Audio,1228.35,1954.52,Summit Wholesale,2024-12-10
+P00193,Decor Pro 1906,Home & Garden,Decor,645.51,836.97,Horizon Retail Co,2024-07-24
+P00194,Tablets Plus 9601,Electronics,Tablets,1811.61,2385.34,PrimeSource Inc,2024-07-01
+P00195,Smartphones Lite 116,Electronics,Smartphones,95.93,123.62,NovaTrade Partners,2025-07-23
+P00196,Frozen Plus 6637,Grocery,Frozen,29.19,43.45,PrimeSource Inc,2023-09-25
+P00197,Organic Standard 8407,Grocery,Organic,40.47,74.18,PrimeSource Inc,2024-07-04
+P00198,Personal Care Standard 665,Beauty,Personal Care,59.99,74.85,Vertex Commerce,2021-10-01
+P00199,Cycling Elite 2185,Sports,Cycling,358.96,681.97,Horizon Retail Co,2022-04-06
+P00200,Team Sports Lite 2878,Sports,Team Sports,478.49,584.13,NovaTrade Partners,2023-08-13
+P00201,Beverages Pro 7896,Grocery,Beverages,33.1,42.86,BlueRiver Logistics,2024-03-12
+P00202,Kitchen Max 7222,Home & Garden,Kitchen,1230.5,1753.07,Apex Distribution,2024-04-17
+P00203,Sportswear Lite 5302,Apparel,Sportswear,119.92,185.9,NovaTrade Partners,2023-04-25
+P00204,Fitness Pro 9879,Sports,Fitness,313.47,618.32,Apex Distribution,2023-06-18
+P00205,Kids Plus 7533,Apparel,Kids,103.58,228.63,BlueRiver Logistics,2024-02-08
+P00206,Women's Wear Max 4002,Apparel,Women's Wear,195.1,285.04,Apex Distribution,2022-09-20
+P00207,Pantry Lite 3370,Grocery,Pantry,41.45,65.61,Apex Distribution,2022-10-07
+P00208,Sportswear Standard 2659,Apparel,Sportswear,75.3,112.56,PrimeSource Inc,2024-01-18
+P00209,Skincare Plus 3119,Beauty,Skincare,79.0,136.81,GlobalTech Supplies,2022-09-23
+P00210,Snacks Lite 7536,Grocery,Snacks,10.75,20.2,PrimeSource Inc,2021-09-17
+P00211,Frozen Pro 2877,Grocery,Frozen,10.23,14.24,NovaTrade Partners,2022-07-26
+P00212,Sportswear Plus 5504,Apparel,Sportswear,204.47,274.43,BlueRiver Logistics,2021-08-10
+P00213,Personal Care Plus 734,Beauty,Personal Care,91.35,125.9,NovaTrade Partners,2024-10-25
+P00214,Personal Care Pro 5437,Beauty,Personal Care,48.67,85.93,Apex Distribution,2023-08-27
+P00215,Personal Care Lite 8487,Beauty,Personal Care,82.58,125.93,Vertex Commerce,2025-06-18
+P00216,Women's Wear Plus 8147,Apparel,Women's Wear,108.71,170.19,NovaTrade Partners,2024-02-26
+P00217,Makeup Lite 9366,Beauty,Makeup,87.7,183.4,Horizon Retail Co,2024-10-10
+P00218,Accessories Standard 6299,Electronics,Accessories,1034.5,1923.42,Apex Distribution,2025-10-24
+P00219,Makeup Elite 4671,Beauty,Makeup,94.47,132.51,Summit Wholesale,2024-10-29
+P00220,Decor Lite 5752,Home & Garden,Decor,223.51,431.44,PrimeSource Inc,2024-11-25
+P00221,Furniture Lite 2421,Home & Garden,Furniture,342.2,651.91,PrimeSource Inc,2025-09-01
+P00222,Fragrance Lite 2935,Beauty,Fragrance,21.6,31.97,PrimeSource Inc,2024-02-12
+P00223,Beverages Lite 2967,Grocery,Beverages,23.49,39.77,Horizon Retail Co,2022-01-06
+P00224,Fitness Elite 4813,Sports,Fitness,76.87,145.74,Horizon Retail Co,2025-02-07
+P00225,Sportswear Elite 1641,Apparel,Sportswear,24.0,46.87,Apex Distribution,2023-07-02
+P00226,Team Sports Plus 112,Sports,Team Sports,262.2,463.16,Horizon Retail Co,2022-06-01
+P00227,Audio Max 1270,Electronics,Audio,1032.23,1315.32,Horizon Retail Co,2022-12-21
+P00228,Women's Wear Pro 3750,Apparel,Women's Wear,97.06,146.43,BlueRiver Logistics,2025-04-19
+P00229,Makeup Max 9370,Beauty,Makeup,81.74,159.61,Apex Distribution,2021-11-16
+P00230,Kitchen Standard 2297,Home & Garden,Kitchen,747.42,1427.77,Horizon Retail Co,2025-07-04
+P00231,Men's Wear Pro 3147,Apparel,Men's Wear,208.29,265.52,Summit Wholesale,2024-09-23
+P00232,Men's Wear Standard 8521,Apparel,Men's Wear,24.63,30.04,Vertex Commerce,2025-11-26
+P00233,Laptops Elite 360,Electronics,Laptops,849.46,1648.02,PrimeSource Inc,2024-08-24
+P00234,Audio Max 530,Electronics,Audio,1282.55,2066.65,GlobalTech Supplies,2024-02-04
+P00235,Kitchen Max 2094,Home & Garden,Kitchen,1019.75,1407.05,Summit Wholesale,2024-09-20
+P00236,Cycling Elite 6290,Sports,Cycling,295.15,431.58,PrimeSource Inc,2024-04-22
+P00237,Cycling Elite 1706,Sports,Cycling,101.71,129.04,PrimeSource Inc,2024-09-02
+P00238,Audio Pro 9877,Electronics,Audio,465.5,1026.33,BlueRiver Logistics,2022-02-18
+P00239,Footwear Lite 9560,Apparel,Footwear,63.0,126.97,Vertex Commerce,2021-08-24
+P00240,Furniture Elite 2593,Home & Garden,Furniture,251.16,435.09,BlueRiver Logistics,2021-09-04
+P00241,Tablets Max 4694,Electronics,Tablets,718.67,1399.72,GlobalTech Supplies,2024-07-03
+P00242,Fitness Elite 2954,Sports,Fitness,352.92,551.35,Apex Distribution,2023-04-15
+P00243,Sportswear Standard 7569,Apparel,Sportswear,153.44,250.57,NovaTrade Partners,2025-07-21
+P00244,Tablets Max 8457,Electronics,Tablets,501.94,821.13,GlobalTech Supplies,2023-03-10
+P00245,Furniture Plus 7803,Home & Garden,Furniture,204.94,419.07,PrimeSource Inc,2022-07-12
+P00246,Organic Lite 4798,Grocery,Organic,28.25,43.88,GlobalTech Supplies,2022-03-14
+P00247,Kitchen Max 367,Home & Garden,Kitchen,838.32,1121.24,PrimeSource Inc,2024-11-06
+P00248,Beverages Elite 870,Grocery,Beverages,13.94,21.0,PrimeSource Inc,2023-10-08
+P00249,Swimming Pro 5298,Sports,Swimming,209.62,305.34,NovaTrade Partners,2025-02-16
+P00250,Kitchen Lite 419,Home & Garden,Kitchen,868.78,1167.7,Horizon Retail Co,2022-05-23
+P00251,Skincare Plus 4132,Beauty,Skincare,23.63,30.4,GlobalTech Supplies,2024-01-26
+P00252,Kids Plus 1517,Apparel,Kids,118.81,229.96,Horizon Retail Co,2022-12-05
+P00253,Furniture Lite 955,Home & Garden,Furniture,542.17,774.37,Summit Wholesale,2024-01-11
+P00254,Organic Standard 5354,Grocery,Organic,8.16,17.81,Apex Distribution,2024-09-22
+P00255,Kids Plus 4754,Apparel,Kids,83.11,123.5,PrimeSource Inc,2022-06-04
+P00256,Outdoor Sports Lite 407,Sports,Outdoor Sports,151.71,194.05,Summit Wholesale,2022-05-28
+P00257,Outdoor Sports Plus 3852,Sports,Outdoor Sports,252.63,382.58,Horizon Retail Co,2022-05-24
+P00258,Personal Care Standard 9695,Beauty,Personal Care,58.9,84.37,Summit Wholesale,2024-12-30
+P00259,Decor Elite 9704,Home & Garden,Decor,773.79,1258.45,NovaTrade Partners,2024-07-06
+P00260,Smartphones Max 9686,Electronics,Smartphones,213.81,281.86,Apex Distribution,2023-11-14
+P00261,Snacks Elite 5308,Grocery,Snacks,28.07,51.94,Vertex Commerce,2023-09-18
+P00262,Organic Pro 6599,Grocery,Organic,31.46,54.96,Horizon Retail Co,2021-06-14
+P00263,Snacks Pro 6203,Grocery,Snacks,50.5,83.37,GlobalTech Supplies,2021-07-08
+P00264,Frozen Max 1595,Grocery,Frozen,42.08,51.94,Vertex Commerce,2024-09-05
+P00265,Footwear Max 9368,Apparel,Footwear,120.84,147.73,NovaTrade Partners,2023-07-16
+P00266,Organic Elite 6752,Grocery,Organic,21.66,35.45,PrimeSource Inc,2026-01-16
+P00267,Outdoor Lite 859,Home & Garden,Outdoor,592.65,953.58,Horizon Retail Co,2025-02-22
+P00268,Personal Care Lite 5837,Beauty,Personal Care,27.39,45.64,NovaTrade Partners,2021-08-07
+P00269,Laptops Plus 6416,Electronics,Laptops,1307.14,2036.85,Horizon Retail Co,2025-02-16
+P00270,Fragrance Standard 1374,Beauty,Fragrance,61.99,90.74,GlobalTech Supplies,2025-09-13
+P00271,Frozen Elite 7331,Grocery,Frozen,54.23,75.87,Vertex Commerce,2022-11-10
+P00272,Laptops Max 5838,Electronics,Laptops,859.25,1325.11,PrimeSource Inc,2024-03-13
+P00273,Cycling Pro 5853,Sports,Cycling,209.61,354.63,Apex Distribution,2025-08-29
+P00274,Pantry Elite 4972,Grocery,Pantry,16.63,21.64,NovaTrade Partners,2023-07-05
+P00275,Men's Wear Max 4207,Apparel,Men's Wear,190.98,284.98,Horizon Retail Co,2025-03-23
+P00276,Men's Wear Plus 3661,Apparel,Men's Wear,99.87,200.72,Apex Distribution,2021-12-25
+P00277,Tablets Lite 4836,Electronics,Tablets,85.83,137.94,Horizon Retail Co,2024-07-07
+P00278,Fitness Lite 3947,Sports,Fitness,455.16,642.56,GlobalTech Supplies,2023-10-06
+P00279,Kids Pro 146,Apparel,Kids,196.98,253.67,Vertex Commerce,2024-12-09
+P00280,Beverages Plus 7107,Grocery,Beverages,23.83,49.53,Apex Distribution,2022-01-18
+P00281,Haircare Elite 7932,Beauty,Haircare,10.15,21.98,PrimeSource Inc,2024-11-28
+P00282,Outdoor Sports Lite 1362,Sports,Outdoor Sports,682.12,868.82,BlueRiver Logistics,2023-01-07
+P00283,Swimming Lite 6300,Sports,Swimming,446.84,878.9,PrimeSource Inc,2024-07-20
+P00284,Frozen Lite 2233,Grocery,Frozen,31.23,50.46,Horizon Retail Co,2021-08-02
+P00285,Outdoor Standard 2870,Home & Garden,Outdoor,604.19,927.91,NovaTrade Partners,2022-02-02
+P00286,Women's Wear Max 7271,Apparel,Women's Wear,32.11,40.57,Apex Distribution,2023-07-16
+P00287,Kids Pro 8616,Apparel,Kids,152.9,189.47,PrimeSource Inc,2024-10-12
+P00288,Kids Lite 8723,Apparel,Kids,48.65,77.32,Horizon Retail Co,2023-01-24
+P00289,Smartphones Pro 1569,Electronics,Smartphones,129.99,170.33,PrimeSource Inc,2021-09-29
+P00290,Tablets Plus 7983,Electronics,Tablets,1419.81,2285.49,PrimeSource Inc,2023-02-01
+P00291,Swimming Lite 1363,Sports,Swimming,282.93,565.56,NovaTrade Partners,2023-04-05
+P00292,Laptops Lite 8508,Electronics,Laptops,397.12,603.52,Apex Distribution,2023-04-12
+P00293,Sportswear Elite 1937,Apparel,Sportswear,127.17,169.03,BlueRiver Logistics,2023-04-20
+P00294,Sportswear Max 9035,Apparel,Sportswear,102.15,138.9,PrimeSource Inc,2022-07-23
+P00295,Personal Care Standard 5357,Beauty,Personal Care,35.65,45.69,Summit Wholesale,2023-06-09
+P00296,Tablets Standard 5174,Electronics,Tablets,506.07,1119.83,Apex Distribution,2025-11-04
+P00297,Pantry Elite 7224,Grocery,Pantry,5.29,8.8,BlueRiver Logistics,2025-02-23
+P00298,Fitness Lite 2899,Sports,Fitness,571.28,883.7,Apex Distribution,2023-11-25
+P00299,Skincare Max 9042,Beauty,Skincare,96.43,166.21,Apex Distribution,2022-08-28
+P00300,Outdoor Standard 4405,Home & Garden,Outdoor,955.83,1629.7,BlueRiver Logistics,2024-11-05
+P00301,Fragrance Standard 6327,Beauty,Fragrance,131.43,192.5,Vertex Commerce,2023-05-21
+P00302,Decor Elite 6019,Home & Garden,Decor,912.96,1404.75,BlueRiver Logistics,2023-09-18
+P00303,Furniture Max 2323,Home & Garden,Furniture,231.31,393.33,Horizon Retail Co,2025-10-09
+P00304,Makeup Pro 2898,Beauty,Makeup,14.47,31.03,PrimeSource Inc,2022-05-21
+P00305,Kitchen Max 1777,Home & Garden,Kitchen,500.88,1015.25,BlueRiver Logistics,2022-10-02
+P00306,Beverages Pro 3951,Grocery,Beverages,21.93,34.11,NovaTrade Partners,2022-05-22
+P00307,Women's Wear Max 1575,Apparel,Women's Wear,31.6,51.26,GlobalTech Supplies,2022-04-03
+P00308,Decor Max 2140,Home & Garden,Decor,809.73,1490.55,Apex Distribution,2025-10-17
+P00309,Appliances Elite 2390,Home & Garden,Appliances,324.45,472.61,Apex Distribution,2025-06-08
+P00310,Kitchen Elite 1916,Home & Garden,Kitchen,256.25,472.93,NovaTrade Partners,2025-06-21
+P00311,Furniture Standard 9016,Home & Garden,Furniture,598.16,844.97,PrimeSource Inc,2022-02-06
+P00312,Cycling Plus 334,Sports,Cycling,533.24,838.74,Vertex Commerce,2023-03-29
+P00313,Swimming Lite 5091,Sports,Swimming,275.73,561.82,Vertex Commerce,2022-03-28
+P00314,Decor Standard 4739,Home & Garden,Decor,140.49,172.56,Apex Distribution,2023-06-23
+P00315,Decor Lite 9895,Home & Garden,Decor,669.97,1088.14,GlobalTech Supplies,2023-03-04
+P00316,Makeup Lite 6711,Beauty,Makeup,81.34,160.66,Vertex Commerce,2022-07-17
+P00317,Audio Elite 8238,Electronics,Audio,550.63,820.14,Summit Wholesale,2022-08-25
+P00318,Swimming Elite 2232,Sports,Swimming,200.47,326.55,PrimeSource Inc,2023-04-23
+P00319,Men's Wear Standard 688,Apparel,Men's Wear,14.77,31.5,Vertex Commerce,2022-07-26
+P00320,Accessories Max 9792,Electronics,Accessories,392.79,520.2,NovaTrade Partners,2025-03-21
+P00321,Organic Max 4260,Grocery,Organic,8.64,15.17,PrimeSource Inc,2021-06-02
+P00322,Snacks Standard 9860,Grocery,Snacks,62.75,86.9,Apex Distribution,2026-04-21
+P00323,Makeup Standard 7404,Beauty,Makeup,84.11,157.39,Vertex Commerce,2023-06-27
+P00324,Snacks Lite 8840,Grocery,Snacks,2.05,3.36,GlobalTech Supplies,2024-07-17
+P00325,Women's Wear Pro 1489,Apparel,Women's Wear,84.75,162.88,Apex Distribution,2022-07-23
+P00326,Outdoor Elite 5686,Home & Garden,Outdoor,538.96,718.49,Apex Distribution,2025-06-24
+P00327,Decor Max 1429,Home & Garden,Decor,955.2,1640.2,Horizon Retail Co,2022-09-13
+P00328,Tablets Elite 9929,Electronics,Tablets,496.64,1038.21,BlueRiver Logistics,2025-12-23
+P00329,Accessories Elite 1819,Electronics,Accessories,187.28,289.57,PrimeSource Inc,2025-09-07
+P00330,Decor Lite 5434,Home & Garden,Decor,296.42,564.12,Vertex Commerce,2025-04-15
+P00331,Outdoor Sports Pro 333,Sports,Outdoor Sports,192.22,264.86,Horizon Retail Co,2024-12-22
+P00332,Team Sports Standard 2632,Sports,Team Sports,112.29,221.59,GlobalTech Supplies,2023-03-23
+P00333,Laptops Elite 3987,Electronics,Laptops,857.08,1616.15,Horizon Retail Co,2025-07-16
+P00334,Swimming Pro 8595,Sports,Swimming,564.57,767.32,Vertex Commerce,2023-10-05
+P00335,Outdoor Sports Pro 1305,Sports,Outdoor Sports,305.26,566.54,Vertex Commerce,2023-05-15
+P00336,Audio Lite 1954,Electronics,Audio,1204.81,1834.51,Summit Wholesale,2026-01-19
+P00337,Frozen Elite 4293,Grocery,Frozen,40.36,74.37,GlobalTech Supplies,2023-04-12
+P00338,Snacks Plus 8590,Grocery,Snacks,29.59,46.74,Apex Distribution,2023-11-06
+P00339,Fragrance Max 2965,Beauty,Fragrance,133.71,183.49,BlueRiver Logistics,2022-07-11
+P00340,Footwear Lite 178,Apparel,Footwear,36.13,68.72,BlueRiver Logistics,2024-02-06
+P00341,Personal Care Plus 6626,Beauty,Personal Care,135.87,196.99,Apex Distribution,2024-07-31
+P00342,Audio Lite 1063,Electronics,Audio,186.76,279.82,NovaTrade Partners,2023-04-22
+P00343,Cycling Lite 7820,Sports,Cycling,164.63,359.93,NovaTrade Partners,2023-12-21
+P00344,Sportswear Plus 9354,Apparel,Sportswear,66.11,110.99,Vertex Commerce,2024-11-19
+P00345,Beverages Plus 6093,Grocery,Beverages,12.32,22.14,Apex Distribution,2024-10-03
+P00346,Furniture Pro 8427,Home & Garden,Furniture,337.32,674.75,Apex Distribution,2022-08-23
+P00347,Appliances Elite 5294,Home & Garden,Appliances,62.75,115.65,Vertex Commerce,2023-09-06
+P00348,Sportswear Plus 4153,Apparel,Sportswear,197.92,267.42,Vertex Commerce,2023-08-21
+P00349,Makeup Lite 4480,Beauty,Makeup,43.6,53.83,BlueRiver Logistics,2024-08-27
+P00350,Accessories Standard 1318,Electronics,Accessories,1167.31,1872.78,Apex Distribution,2025-10-28
